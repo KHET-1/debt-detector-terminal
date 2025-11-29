@@ -1,0 +1,52 @@
+/* Terminal black background */
+body {
+    background-color: #000000;
+    color: #00FF00;
+    font-family: 'Courier New', monospace;
+}
+
+/* Input box styling */
+.terminal-input textarea {
+    background-color: #0a0a0a !important;
+    color: #00FF00 !important;
+    border: 2px solid #00FF00 !important;
+    box-shadow: 0 0 10px #00FF00;
+    font-family: 'Courier New', monospace !important;
+}
+
+/* Output display */
+.terminal-output {
+    background-color: #000000 !important;
+    color: #00FF00 !important;
+    border: 2px solid #00FF00 !important;
+    box-shadow: inset 0 0 20px rgba(0, 255, 0, 0.2);
+    padding: 20px;
+    font-family: 'Courier New', monospace !important;
+    white-space: pre-wrap;
+    overflow-y: auto;
+    max-height: 600px;
+}
+
+/* Blinking cursor */
+.cursor {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+/* Green glow button */
+.analyze-button {
+    background-color: #001a00 !important;
+    color: #00FF00 !important;
+    border: 2px solid #00FF00 !important;
+    box-shadow: 0 0 10px #00FF00 !important;
+    transition: all 0.3s;
+}
+
+.analyze-button:hover {
+    background-color: #003300 !important;
+    box-shadow: 0 0 20px #00FF00 !important;
+}
